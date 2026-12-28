@@ -51,16 +51,18 @@ Dear reader, I will quite candidly admit that I had that one nowhere near my Bin
 
 How in the name of anything holy you might still believe in do you summarize a year in which we had nationwide technology outages, sweeping technological change in the form of LLM-powered systems and tools, and the worldwide leader of a religion of close to 2 billion people telling us to "be careful", all in the same twelve-month span?
 
-It just defies summarization.
+It just really defies summarization.
 
 ---
 
-As in years past, I'll go through the predictions I made a year ago, but I gotta tell you, I think this year is going to just be one of those "Let's call the whole thing off." I suspect that in retrospect, my predictions are going to look petty, inane, and pretty irrelevant compared to what we actually lived through. If you want to just skip to the upcoming year's predictions, [feel free](#2027-predictions), but in the meantime, tradition calls, so... shall we?
+Take a breath before we go on--both the 2026 recap and the 2027 predictions are long reads, so go grab a favorite beverage and settle in. As in years past, I'll go through the predictions I made a year ago, but I gotta tell you, as I started this process, I had a strong inclination to just hand-wave it all away with a "Let's just call the whole thing off" because I suspected that, in retrospect, my predictions are going to look petty, inane, and pretty irrelevant compared to what we actually lived through. If you want to just skip to the upcoming year's predictions, [feel free](#2027-predictions). In the meantime, tradition calls, so... shall we? (Teaser: I did a lot better than I imagined I would.)
 
-## 2026 Predictions
-As a quick reminder, each prediction came with a "probability" score that represented my confidence in that prediction. Values closer to 1.0 are more confident, with 1.0 representing a "There is no way in any universe in the Multiverse that this doesn't happen", and 0.0 being "I have so little faith in this prediction I probably shouldn't even make it". Most fall between 0.3 and 0.7.
+---
 
-And, in each prediction's "Result" section, I give myself either a +1 or -1 (or sometimes a 0), as a way of quickly summarizing the year's predictions overall.
+## 2026 Predictions: Recap and Score
+As a quick reminder, each prediction came with a "probability" score that represented my confidence in that prediction. Values closer to 1.0 are more confident, with 1.0 representing a "There is no way in any universe in the Multiverse that this doesn't happen", and 0.0 being "This prediction is so not-gonna-happen I probably shouldn't even mention it". Most fall between 0.3 and 0.7.
+
+Also, as I do each time I do this recap, in each prediction's "Result" section, I give myself either a +1 or -1 (or sometimes a 0), as a way of quickly summarizing the year's predictions overall.
 
 On 1 January 2026, I wrote...
 
@@ -250,7 +252,7 @@ I know, I know, but we're serious this time. We're in the final proofs-editing s
 * ten wins ("+1"s), against
 * four (!) losses ("-1"s)
 
-... which surprises the hell out of me--I was seriously expecting the reverse. Candor compels me to admit that if we were tracking the predictions I *didn't* make, it'd be a very different reckoning. This was a wild, wild year.
+... which surprises the hell out of me--I was seriously expecting the reverse. Candor compels me to admit that if we were tracking the predictions I *didn't* make, it'd be a very different reckoning, but as they say, hindsight is always 20/20. One thing is really obvious: This was a wild, wild year. (Strangely, it was also really cathartic to write all of the above, if that wasn't obvious in reading it.)
 
 ---
 
@@ -428,6 +430,15 @@ I don't know if this model needs to be the same across harnesses/agents, but it 
 
 (It's also possible we'll see agents/harnesses make stronger use of the security models that are already present, but that's not been the history of our industry--when faced with a problem that's been somewhat solved before, we tend to invent whole new things rather than rely on what's been there before. So I'm not holding my breath on that.)
 
+#### LLM "caching" solutions will emerge (*p* 0.4)
+Context windows keep getting bigger because we find that every time the agent/harness compacts its context window, we run the risk of losing important nuances that've been built up over time. What's worse, quitting the session throws all that context away, which then has to be re-built, which requires ingesting, parsing, organizing, and so on. It may not seem like much, but when we pair this with calls to external files (SKILLS), MCP and RAG servers, as well as just the time and token spend to build it up once, we begin to realize that a mature context is not the kind of thing that's that easy to discard. And, a basic rule of computer science holds, "If it's expensive to acquire, cache it."
+
+In this particular case, I suspect that we'll see a harness/agent/assistant come up with a binary (non-Markdown) format by which to store its current working context, such that it can be quickly swapped back in when the harness/agent/assistant comes back online, and then possibly share and/or merge these context caches with other harness/agent/assistants where teams of LLMs are collaborating. There may already be a few file formats out there, but I suspect somebody will come up with one, trumpet it hard, get some traction, and the other (hundreds of) tools, not wanting to be missing any particular feature, will adopt it. (Look at how quickly SKILLS were adopted once the popular kid was using them.)
+
+#### AI-based startup consolidation will hit hard by the end of the year (*p* 0.7)
+[IdeaProof](https://ideaproof.io/failures/ai-startups) has a website that tracks the "AI reckoning": 89 documented cases, USD$36B raised, 52 "true failures". You can browse the site to get a sense of where and how the failures occurred. My point (and prediction) is that these numbers are going to skyrocket in 2027 as even some of the bigger names using AI begin to struggle and/or fail (acquisition being the best-case scenario for some of them).
+
+Look, in any market, when you have *hundreds* of discrete products, as we do with harnesses/agents/assistants, many of whom can't even differentiate their features against their competitors' because they all have almost exactly the same feature set, you have a market ripe for commoditization and consolidation. That scythe is coming for these companies in 2027, and there's just no amount of VC injection that can prevent it from happening.
 
 
 
@@ -436,7 +447,17 @@ I don't know if this model needs to be the same across harnesses/agents, but it 
 
 
 
-As always, feel free to comment and tell me why I'm crazy, in whatever forums feel comfortable. In the meantime, talk to you all next year... if not sooner.
+
+
+
+## Wrap-up
+2027 has a lot of positive things going for it as we prepare to cross the starting line. There's a lot of ambiguity and concern, of course, but that's what happens when tech decides that in addition to all the other industries it's "disrupted", it's going to disrupt itself. The remainder of this decade will likely be the redefinition of what being in this industry looks like and what being a software developer entails and involves, and as things begin to solidify there, we'll figure out where and how everything plays out going forward. I've said it for (checks notes) at least three years running now, but the Ancient Chinese Curse said, "May you live in interesting times", and wow, were they right about it being a curse.
+
+But--here's the lining in the cloud--it's also an opportunity, born on the winds of one of those "Whirlwinds of Creative Destruction" that Alan Greenspan described in his autobiography. 2024 and 2025 made it hard for those of us not drowning in the Silicon Valley's ocean of startup Kool-Aid to see where those lines of opportunity were, but now we're starting to see the birds promising land nearby. It's not going to calm the waters down at all--not for a while, probably not until 2030 before things are "settled" in any meaningful way--but if you can "choose your line" as the extreme sports folk like to say, you can have a path to steer to and possibly not only weather the storm, but come out ahead. Maybe.
+
+In the meantime, think about it this way: There was no way that a single decade that had both COVID and Trump was going to be anything *but* "interesting".
+
+Thanks for making it all the way to the end, dear reader. As always, feel free to comment on whatever forums feel comfortable and tell me why I'm crazy or wrong or both.
 
 ---
 
