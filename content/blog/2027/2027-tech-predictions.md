@@ -9,18 +9,18 @@ It's that time of the year again, when I make predictions for the upcoming year.
 
 <!--more-->
 
-You know, every December, I sit down in front of the keyboard and I think, "How do I summarize the past 12 months?" Some years, like 2016, it's pretty easy because the year, overall, was pretty boring. Nothing major happened no significant technology shifts, no wild and exciting predictions, not even some random geopolitical event that sends ripples through the tech industry. Just... plodding along, releasing new versions of the same old stuff, and making it pretty easy, overall, to see the path going forward.
+You know, every December, I sit down in front of the keyboard (yes, I write every word of these--no LLM was loaded in the authoring of this post), and I think, "How do I summarize the past 12 months?" Some years, like [2016](https://blogs.newardassociates.com/blog/2017/2017-tech-predictions.html), it's pretty easy because the year, overall, was pretty boring. Nothing major happened, no significant technology shifts, no wild and exciting predictions, not even some random geopolitical event that sends ripples through the tech industry. Just... plodding along, releasing new versions of the same old stuff, and making it pretty easy, overall, to see the path going forward.
 
 Then, there was 2026.
 
-Though countless writers and speakers and hosts will try, summarizing 2026 into some kind of neat, packaged collection is, I think, impossible. If you type "Summarize the major events of 2026" into Google, their AI overview (itself an interesting event!) gives us:
+Though countless writers and speakers and hosts will try, summarizing 2026 into some kind of neat, packaged collection is, I think, impossible. In fact, if you type "Summarize the major events of 2026" into Google, their AI overview (itself an interesting event!) gives us:
 
 > The year 2026 was defined by major geopolitical conflicts, a historic U.S. political shift, deep-space milestones, and the 250th anniversary of the United States.
 >
 > Global Conflicts & Politics
 > 
 
-... you know what, we lived it, let's not dwell on all that in this entry, though obviously the war with Iran, the capture of Maduro, the conflicts in Gaza and Ukraine, they were all pretty world-shaking.
+... you know what, we lived it, let's not dwell on all that in this entry, though obviously the war with Iran, the capture of Maduro, the conflicts in Gaza and Ukraine, they were all pretty world-shaking. Just not all that directly impactful on the tech sector.
 
 > U.S. Domestic News & Milestones
 > 
@@ -34,7 +34,7 @@ Though countless writers and speakers and hosts will try, summarizing 2026 into 
 > • Major Tech and Aviation Outages. A string of major outages across Microsoft, banking systems, and the Federal Aviation Administration caused widespread disruptions, including the largest nationwide flight ground stop in decades. [1] (https://www.buzzfeed.com/tanishtha_kotian/2026-unbelievable-moments-politics-pop-culture), [2] (https://www.youtube.com/watch?v=jnSqn7kaPAg)
 > 
 
-Two of the three items here are tech-related: the (supposed) mathematical breakthrough, and the massive outages, which preliminary investigations suggested were a rolling outage started by a router failing due to an overload of data during an upgrade--supposedly a new AI-based software system--to FAA software (["legacy telecommunications equipment became unstable after excessive network traffic overwhelmed parts of the system."](https://www.ciotech.us/faa-ground-stop-2026/)). The official FAA incident report is [here](https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers).
+Two of the three items here are tech-related, though diametrically opposite one another in nature: the (supposed) mathematical breakthrough, and the massive outages, which preliminary investigations suggested were a rolling outage started by a router failing due to an overload of data during an upgrade--supposedly a new AI-based software system--to FAA software (["legacy telecommunications equipment became unstable after excessive network traffic overwhelmed parts of the system."](https://www.ciotech.us/faa-ground-stop-2026/)). The official FAA incident report is [here](https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers), by the way, if you want the talking points.
 
 But then, we get to....
 
@@ -45,11 +45,13 @@ But then, we get to....
 
 > • Papal Encyclical on AI. In May, Pope Leo XIV published his first encyclical, Magnifica humanitas (https://www.google.com/search?kgmid=%2Fg%2F11z73_hjv9&q=summarize+the+major+events+of+2026+magnifica+humanitas), calling for stronger global regulations on artificial intelligence and issuing an apology for the Catholic Church's historical role in condoning slavery.
 
-The POPE. The freakin' **Pope**. The leader of the Catholic Church, an institution whose lifetime is measured in *millennia*, weighed in on the technology sector, specifically, on the concerns and dangers and warnings and all that other stuff about ***artificial intelligence***.
+The POPE. The freakin' **Pope**. The leader of the Catholic Church, an institution whose lifetime is measured in *millennia*, weighed in on the technology sector. Specifically, on the concerns and dangers and warnings and all that other stuff about ***artificial intelligence***.
 
 Dear reader, I will quite candidly admit that I had that one nowhere near my Bingo card for 2026.
 
-How in the name of anything holy you might still believe in do you summarize a year in which we had nationwide technology outages, sweeping technological change in the form of LLM-powered systems and tools, and the worldwide leader of close to 2 billion people telling us to "be careful", all in the same twelve-month span? I'm sorry, it just defies easy summarization.
+How in the name of anything holy you might still believe in do you summarize a year in which we had nationwide technology outages, sweeping technological change in the form of LLM-powered systems and tools, and the worldwide leader of a religion of close to 2 billion people telling us to "be careful", all in the same twelve-month span?
+
+It just defies summarization.
 
 ---
 
@@ -261,8 +263,15 @@ As I do every year, each prediction comes with a probability factor (*p*) that r
 
 And... yeah, the AI roller-coaster is still not done with us, in my opinion, so buckle in.
 
+#### "AI" projects are going to be much more thoroughly ROI calculated (*p* 0.7)
+It's been two years since the "AI Revolution" kicked off, and companies put a ton of money into projects that were supposed to provide deep benefits to their labor costs (by using AI to replace employees). A lot of them didn't do a lot of formal calculation of return-on-investment; a Q1 2026 survey of 134 CEOs by[YAID](https://youraidept.com/benchmark/2026) found 86% were not formally measuring AI ROI, and 54% had experienced a failed AI project. What's more, companies discovered that the actual payoff of an "AI" project takes a lot longer than originally assumed. Across major surveys, expected or realized payback often stretches past six months--[Deloitte's benchmark](https://www.deloitte.com/global/en/what-we-do/capabilities/ai/research/ai-roi-the-paradox-of-rising-investment-and-elusive-returns.html cited 2–4 years as typical (with only 6% within a year). (Keep Disraeli [^5] close at hand when you read the reports, but they're still interesting reading.)
+
+That grace period, where you could say the magical letters "A" and "I" and immediately get funding, headcount, and at least a year's grace period, is officially over. Companies are going to be looking for the return on their (sometimes massive) investment, and if it's not there, they're going to cut bait and move to new waters.
+
+And based on those reports, there's a lot of projects that are going to be cut.
+
 #### The Long Dark Jobs Winter begins to give way (*p* 0.6)
-This time last year, I was finishing up my time at Capital One, and once again the job markets have made this an interesting time to have that green border on your LinkedIn avatar. [Trueup](https://www.trueup.io/layoffs) tells us 227K people, across 800+ layoffs, were given the figurative pink slip. That doesn't even include (I don't think) the "Voluntary Exit Offers" program that companies (most notably [Microsoft](https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/), twice) offered their people.
+This time last year, I was finishing up my time at Capital One, brushing up the resume for another dive into the unemployment pool, and once again the job markets have made this an interesting time to have that green border on your LinkedIn avatar. [Trueup](https://www.trueup.io/layoffs) tells us 227K people, across 800+ layoffs, were given the figurative pink slip. That doesn't even include (I don't think) the "Voluntary Exit Offers" program that companies (most notably [Microsoft](https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/), twice) offered their people.
 
 But the even more interesting stat on the Trueup page is the little ticker that's below the graph: "Looking for a job? 299,400 open jobs at tech companies..." It's a real-time (?) ticker, fluctuating and up to 299,515 even as I write this. The point being, it feels like companies are starting to open their doors again, having spent 2026 recalibrating and reorganizing. My personal theory is that this is (maybe) the final spasms of refactoring all of the unsustainable salaries that were offered to (predominantly senior) engineers during the pandemic [^2], which also explains why the majority of the impact was being felt by senior engineers.
 
@@ -297,7 +306,7 @@ Point is, systems thinking tells us that just opening the throttle up on one sid
 
 Bringing this back to the point of this prediction, I think a lot of companies are going to experiment with "gen-it-yourself" for a bit, then realize the problems inherent with using that approach at scale, and retreat back to using well-established software packages that other people have written and gotten good mileage out of, aka "open source".
 
-#### Open-source forks explode (*p* 0.5)
+#### Open-source forks proliferate expoentially (*p* 0.5)
 Now take everything I just said above, and imagine you're a CTO who's looking at an OSS package and saying, "Well, it does 80-90% of what we want, but...." Take the existing OSS package, fork it, feed it into your coding agent of choice, then propose a few new features for it and... voila! We have our "best of both worlds".
 
 Now, technically, the civic-minded CTO would take those changes and submit them back upstream to the OSS package's organizers for adoption. Not all CTOs are civic-minded, yes, but not all of those features are going to be something that's on the OSS governors' roadmap, either, and a good many of those PRs/submissions are going to be roundly rejected. Those CTOs will not be dissuaded, particularly since they had success with adding the features--they'll simply maintain their own fork of the package, and periodically use the same coding agent to incorporate fixes and other work from the original package source.
@@ -307,16 +316,111 @@ This seems entirely too plausible to me, and a scenario that doesn't have a "cra
 #### Software factories start their Gartner Hype Cycle climb (*p* 0.8)
 ... and will:
 
-* reach the Peak of Inflated Expectations (*p* 0.7)
-* fall into the Trough of Disillusionment (*p* 0.5)
-* begin the slow ramp up the Slope of Enlightenment (*p* 0.3)
+* reach the Peak of Inflated Expectations (*p* 0.7),
+* then fall into the Trough of Disillusionment (*p* 0.5),
+* and then begin the slow ramp up the Slope of Enlightenment (*p* 0.3)
 
 #### Robots will not do your housework (*p* 0.8)
-Again, the logistical system that would be necessary to support the humanoid robots is simply not there. For example: If you think the energy bills are going up because of data centers, just wait until every household has one (or two!) of those humanoid battery-powered droids lumbering around and requiring a recharge every night (at least), not to mention the demand on WiFi and Internet connectivity they will need to get updates and such. And that's if you believe they're actually ready to take on tasks that aren't carefully scripted and guided. I don't.
+Again, the logistical system that would be necessary to support the humanoid robots is simply not there. For example: If you think the energy bills are going up because of data centers, just wait until every household has one (or two!) of those humanoid battery-powered droids lumbering around and requiring a recharge every night (at least), not to mention the demand on WiFi and Internet connectivity they will need to get updates and such. And that's if you believe they're actually ready to take on tasks that aren't carefully scripted and guided. I don't. They're going to remain a novelty idea throughout 2027, but there will be zero uptake on the idea.
+
+(Look, it's still the rare household that has a Roomba, for crying out loud. If we didn't all jump on the Roomba bandwagon--even with cats doing their best to promote the idea--we're not going to jump on humanoid robots either.)
 
 #### InfoSec is about to get way worse before it gets better (*p* 0.7)
+LLM-powered coding tools giveth, and LLM-powered tools taketh away.
 
+In this particular case, they giveth the InfoSec attackers a powerful ally in trying to find all the little nooks and crannies in a given system's defense, and they taketh away the grace period that a lot of defenders had because humans could only operate at human speeds. We're already seeing some AI-powered hacks starting to litter the InfoSec newscape, and that's probably going to get worse as attackers work to exploit the advantages they have.
 
+But LLM-powered coding tools giveth, too, and by the middle of next year I think the InfoSec defenders are going to start figuring out how to leverage them to their benefit, too. Some part of it will be "gray hat hacking", where a defender uses an LLM-powered tool to simulate attacks against the home system and close the holes it finds. Some part of it will be in incident response, where an agent (carefully constrained) takes steps to triage an incoming attack. Some part of it will be in the code review parts, which we're already seeing, as these tools go deeper and farther with code analysis than we've been able to do before.
+
+Unfortunately, attackers are going to have the advantage for a while to come, particularly against all the home-brewed software that is the subject of the next prediction.
+
+#### Software is about to get way worse before it gets better (*p* 0.6)
+Many  of us are of an age where we remember the heyday of Visual Basic and FoxPro and a bunch of the other 4GL tools. Their promise was best captured by a (as I remember it) Microsoft advertising slogan: "Even your boss can write code!" And that's exactly what happened: Because those tools opened up programming to a whole group of people who didn't really understand the "engineering" part of "software engineering", they created a bunch of applications and released them upon the world (or at least the people reporting to them).
+
+Now, to be clear, this wasn't entirely a bad thing. Yes, a lot of it was what we'd call today "slop", but it also democratized the development of software and forced many of us C/C++ developers out of our Ivory Towers and into the world of ["We're not here to write code (we're here to solve problems)"](https://blogs.newardassociates.com/blog/2015/your-job-is-not-to-write-code.html). But it also created a ton of consulting opportunities in the years to follow, all of which started with the phrase, "So we have this Microsoft Access database that we need to be on the World Wide Web....".
+
+If we're going to look for parallels to other parts of the world as an attempt to understand what will happen here, let's take an admittedly-not-perfect analogy: Cooking. Just about every kitchen in the US is equipped with not only a stove but an oven and a microwave. Grocery stores and bodegas and even the local 7-11 have a bunch of ingredients and staples for sale, and cookbooks can be had for $50, if your parents didn't slip any into your box when you moved out as a young adult. It is by far the cheaper and more "personalized" way to consume food--just cook it yourself!
+
+But as anyone who's ever cooked for themselves knows, it's just not that simple. Sometimes your ingredients expire, which necessitates a trip to the grocery store. Sometimes you follow the recipe and it just turns out terrible. Or at least not great. You have to clean the kitchen (either before or after and sometimes both). Worst of all, sometimes you just sit there staring at the stove with a sense of existential dread because "God I just can't figure out what I want to eat tonight." (Anyone who's ever been a part of those "What do you want to eat" back-and-forth conversations knows that dread, particularly if it's their turn to cook tonight.)
+
+The fact is, do-it-yourself has a certain charm to it, but there's a time and a place. Christmas Day, Thanksgiving, those are almost certainly days you want the house to be filled with the scents and smells of your favorite holiday feast. (Back in my college days, I used to work a diner as a busboy and host, and it always struck me as just deeply sad when people came in on holidays. As an adult, I have a much greater appreciation for why that might be, which is why I routinely hand out invitations to single/alone friends around town, just to make sure they know they have a place to go if they want one.)
+
+All analogies break down the further you push them, of course, and this one breaks down pretty quickly. But the overall thought process, I think, still holds: In a world that has only known restaurants or personal chefs, suddenly we have cookbooks and microwave ovens, and the net cost difference between "eating out" and "eating in" is going to be extremely attractive and a lot of people will want to eat in. And hey, if what you're eating is a bowl of cereal, that's almost always a correct choice. But a cookbook and a microwave doesn't make you Gordon Ramsay, even if you're cooking from his recipes. What's more, if you open a business by cooking from his cookbook, the difference between your skill and his is going to be Really Apparent Really Quickly.
+
+Lest you get the wrong impression about me, dear reader, let me state it plainly: I love that these coding agents and tools are taking the balance back towards the deomocratization of software once again, the same way that VB and VFP and Access did thirty years ago. It's also going to be a rough transition for the industry as a whole, both because those of us who've been to cooking school are going to be competing with those who are armed with microwaves and cookbooks, but also because for a while people are going to be handing out plates of microwaved food and saying, "See, I made it myself! How cool is that?"
+
+Oh, there's probably an analogy here with 3-D printing too, but my dad has one of those and if I go too far examining his new hobby I may lose my inheritance.
+
+#### The programming language explosion is upon us (*p* 0.6)
+One of the memes that's dropping a lot recently is that of the "proof languages" like Lean and Alloy, which offer deterministic analysis of software to predict bugs before they go live, and I think this is going to be the area of most language research in the year to come. Yes, the incorporation of natural language is also going to be floating around somewhere there, but if you're using a non-deterministic LLM coding agent, you want to know that there's some deterministic safety nets involved in there somewhere, particularly if it's being exhaustive in its analysis.
+
+#### The DSL explosion is upon us (*p* 0.7)
+Even more so than general-purpose languages, though, I think we're going to see companies invest heavily into the domain-specific language space for use within their enterprise landscape. [Martin Fowler & Co commented on it](https://martinfowler.com/articles/llm-and-dsls.html). I think the corporation of the future wants to see their employees have the democratizing freedom that comes with the coding agents, but without the ability to take down production by making bad decisions. Home-grown DSLs on top of a core platform enable this "best of both worlds" scenario, particularly since core corporate decisions (such as InfoSec policies and access/non-access to certain systems) can be enforced by being buried inside the DSL's implementation, and deliberately not surfaced to the DSL programmer.
+
+This approach has worked out astoundingly well in the games industry for close to two decades; the fact that this isn't more in use in the non-games industry is something of a deep mystery to me. It becomes less of a mystery, though, if we consider that for a long time "how to build a programming language" has been considered an area of black magic by many developers. If it's black magic, then there's not likely to be a lot of people who we could hire to maintain it if the original author leaves, and that constitutes a risk companies aren't willing to take. Now, though, factor in coding agents/tools that can take up the mantale of maintenance, particularly if it's combined with a strong suite of specifications, and the risk, I think, becomes much more manageable and therefore acceptable.
+
+(BTW, if you're a Fintech, Healthtech, Legaltech, or any kind of "enterprise" software CTO, talk to me--I know how to build this. :-) )
+
+#### "DevSecOps" begins its fade to black (*p* 0.4)
+This, and the term "shift left", are going to slowly start to fade from our industry lexicon.
+
+A few years ago, smart people imagined that if we could unify the activities that operations folks do into an automated pipeline, it would give developers greater visibility into the impact their choices have, and force them to be "operations-aware" when they made particular choices. This would have all kinds of benefits, and gave rise to the term "DevOps". Generically, the idea of putting more and more of this onto the developer's plate became known as "shifting left" (that is, moving things closer to the starting point on the pipeline, assuming a left-to-right diagram where the pipeline starts from developers and moves towards operations).
+
+Unfortunately, the practical impact was to lay off operations staff, pile more required-skills onto the developers, and eventually gave rise to the "DevOps Engineer", an engineer whose job was to manage the DevOps pipeline itself. In other words, we re-segregated the teams into "application development" and "DevOps", and effectively put back up the very silos that DevOps was trying to tear down.
+
+Ironically, when putting coding agents in the hands of actual users (the original promise of "vibe coding"), we're shifting even further left than most "shift left" advocates had ever envisioned, bypassing the developers entirely and having end-users code up their wishes directly. Which then means that we're talking not about "DevOps", or "DevSecOps" (when we added the security folks into the pipeline), but "UserDevSecOps"...
+
+... at which point the whole thing just becomes silly.
+
+#### The AI vendors start to thrash towards a bubble-pop (*p* 0.5)
+I get that the Anthropic IPO made a bunch of new millionaires. I get that OpenAI probably will, too. But their P&L sheets are not well-balanced for a company that needs to find some kind of sustainability at some point, and frankly, with the open models being only a couple of quarters behind the commercial ones (and development continuing to march on), they're in trouble before too long.
+
+As the business folks like to say, what's their "moat"? What do they do that's difficult or impossible for some other company, or in this case open source community, to do as well?
+
+They offer models. Yes, their models look good on initial drop, then within weeks we find the problems and the shortcomings. Conversation starts to turn to how close other models are to the recently-dropped one, then suddenly a different new model drops, and the cycle starts over again. There's no moat here.
+
+They offer tools (harnesses, agents, etc). Yet, the deeper one dives into what these tools are and how they're built, the easier it is to see how relatively easy it is to build them, which is why there's literally hundreds of different harnesses, agents, and assistants flooding the Internet right now. There's no moat here, either, particularly when you consider how relatively easy it is to use coding harnesses, agents and assistants to build competing harnesses, agents, and assistants. (There is a deep, deep irony hiding just under the surface of that last sentence.)
+
+What they're left offering, near as I can tell, is "brand" and "servers". The "servers" put them in the same category as cloud providers, which is a reasonable business model, but one that puts them on a footing alongside Google, Oracle, Microsoft, and some of the other big companies--who also have a whole host of other offerings that the AI vendors lack. If that's the playing field on which they find themselves, they're likely to lose badly.
+
+Which leaves "brand", which is where I think they're leaning hard these days. "Claude X", "Claude Y", we're likely to see a lot more of these kinds of tools coming out, trying to leverage the "Claude" branding in an effort to lean into the fact that many/most consumers don't want to have to wrestle with bringing vendor X's tool to vendor Y's tool and making them work together. (If you're of an age, think of it like this: consumers buying Word Perfect, Lotus 1-2-3, and Harvard Graphics, vs buying the one box of Microsoft Office, twenty-five years ago.)
+
+#### Mainstream languages will evolve... quietly (*p* 0.7)
+In the face of all this AI, it's almost comical to suggest that there's not going to continue to be development on Java, C#, Python, or any of the others in this space. These changes are mostly all laid out already in these languages' respective roadmaps, and most of them have roadmaps that take them through the next couple of years.
+
+And largely, nobody will care. Well, maybe we could say that the coding agents will care. But honestly, most coding agents at this point don't need to be trained on the latest-and-greatest language implementation to know how to use them, and many languages are starting to provide SKILLS files and MCP servers to help assist the coding agents do their thing. And that's arguably a good thing--it means that more can be accomplished with a smaller/less-frontier-ish model.
+
+But us developers? Nah.
+
+#### "Design Patterns" will experience a renaissance (*p* 0.5)
+Thirty years ago, *Design Patterns*, the Gang-of-Four (GoF) book, gave us a lexicon to describe small collections of objects and how they interact. Chain of Responsibility, Decorator, Factory Method, all these and more entered our common vocabulary when we discussed how to build applications.
+
+Now, we're entering an era when we're going to want convenient lexicon to reference when describing/specifying systems to our coding agents, and I think we're going to turn to patterns as a way to do that. We might actually see formal descriptions of these patterns expressed in SKILLS (*p* 0.6), but either way, we're going to want to use those terms to describe how the agents should go about building the things they're going to build.
+
+#### SKILLS files are going to get a facelift (*p* 0.7)
+As I write this, the Vercel-hosted ["Open Agent Skills Ecosystem"](https://www.skills.sh/) has been found to be the target of [a massive supply-chain attack](https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/), and it underscores a core problem with LLMs: They rely on Markdown files and plain prose, and all prose is treated at exactly the same level, which is what leads to easy injection attacks. This is all part of the overall "guardrails" problem that LLMs have in general, but just as MCPs evolved from a STDIO-based protocol to one that's now gRPC-based, I think SKILLS files are going to start evolving into something that's at least a little more defensible and guardable.
+
+What that format will look like, I won't say, but I know that if I were building a harness for internal use inside a company, I'd be thinking very hard about how I wrap and guard against malicious injection via that vector.
+
+For those who aren't familiar with the attack--it's only been a week, after all, JFrog Security posted [LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), a "Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer". If you've used any skill from skills.sh, you're strongly advised to take steps (some of them quite drastic) to ensure you're not using the malicious ones.
+
+Which, come to think of it, yields another prediction:
+
+#### Anti-virus companies rebrand as "AI security" companies (*p* 0.5)
+I mean, seriously, it's the next big thing, and it carries just the same weight of nightly-news-worthy headlines: "Prevent your AI from doing untold damage by downloading McAfee AI Guardian today!"
+
+By the way, I am really hoping I'm wrong about this one--I look forward to those ads with the about the same enthusiasm as my next root canal.
+
+But on a related note:
+
+#### AI "sandboxes" will begin to appear (*p* 0.6)
+I think the attempts to guardrail the LLM itself are going to end up nowhere. It's in the nature of how they work--they simply have no notion of how which tokens coalesce into which other tokens, and trying to give them the ability to self-censor implies a degree of comprehension and rationality that they simply do not have.
+
+So if we can't put the guardrails inside the LLM, we're going to have to sandbox it, and the simpler the rules of the sandbox, the better. If we look at security systems of a previous generation, we have the UNIX filesystem model, which has three tiers (user, group, world) and three actions (read, write, execute), which has created a pretty simple and well-understood model for operating systems for decades. I suspect that something along these same lines would be the right model for LLMs inside this sandbox, but it's going to vary from harness to harness, and I'm not sure if people are thinking at that level.
+
+I don't know if this model needs to be the same across harnesses/agents, but it will probably standardize into one over the rest of the decade, at least around two or three competing models. Same thing happened in OS security--there's the UNIX model, the Windows model (ACLs and DACLs and the lot), and not a whole lot else.
+
+(It's also possible we'll see agents/harnesses make stronger use of the security models that are already present, but that's not been the history of our industry--when faced with a problem that's been somewhat solved before, we tend to invent whole new things rather than rely on what's been there before. So I'm not holding my breath on that.)
 
 
 
@@ -337,3 +441,5 @@ As always, feel free to comment and tell me why I'm crazy, in whatever forums fe
 [^3]: There is no such thing as an infinite power source. Even the stars have a finite energy output for a given moment, and even they, eventually, run out of fuel. It's why entropy always wins. But it's often safe to assume "infinite" when the scope--say, a starship of 2,000 individuals--is small enough.
 
 [^4]: I challenge you to find a bathroom, either. Such things are, apparently, not necessary in the 24th-century. Which, if we imagine a creative use of transporter technology.... Ew, no, I can't even imagine I wrote that. If anybody actually reads this far, I owe you a beverage of your choice, collectible at any conference we're both at.
+
+[^5]: Benjamin Disraeli is the one who said, "There are three kinds of lies in the world: Lies, damned lies, and statistics." Commonly attributed to Mark Twain because America loves their folksy author more than a 19th-century British Prime Minister.
