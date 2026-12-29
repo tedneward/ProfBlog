@@ -25,7 +25,7 @@ Though countless writers and speakers and hosts will try, summarizing 2026 into 
 > U.S. Domestic News & Milestones
 > 
 
-... let's skip this section, too, for the same reason. (I will, however, remind all of us that we lost some good people along the way that we shouldn't have, namely our fellow citizens [Pretti](https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti) and [Good](https://en.wikipedia.org/wiki/Killing_of_Ren%C3%A9e_Good).)
+... let's skip this section, too, for the same reason. (I will, however, remind all of us that we lost some good people along the way that we shouldn't have; RIP [Alex Pretti](https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti) and [Rene Good](https://en.wikipedia.org/wiki/Killing_of_Ren%C3%A9e_Good).)
 
 > Science, Space & Technology
 > 
@@ -268,9 +268,9 @@ And... yeah, the AI roller-coaster is still not done with us, in my opinion, so 
 #### "AI" projects are going to be much more thoroughly ROI calculated (*p* 0.7)
 It's been two years since the "AI Revolution" kicked off, and companies put a ton of money into projects that were supposed to provide deep benefits to their labor costs (by using AI to replace employees). A lot of them didn't do a lot of formal calculation of return-on-investment; a Q1 2026 survey of 134 CEOs by[YAID](https://youraidept.com/benchmark/2026) found 86% were not formally measuring AI ROI, and 54% had experienced a failed AI project. What's more, companies discovered that the actual payoff of an "AI" project takes a lot longer than originally assumed. Across major surveys, expected or realized payback often stretches past six months--[Deloitte's benchmark](https://www.deloitte.com/global/en/what-we-do/capabilities/ai/research/ai-roi-the-paradox-of-rising-investment-and-elusive-returns.html cited 2–4 years as typical (with only 6% within a year). (Keep Disraeli [^5] close at hand when you read the reports, but they're still interesting reading.)
 
-That grace period, where you could say the magical letters "A" and "I" and immediately get funding, headcount, and at least a year's grace period, is officially over. Companies are going to be looking for the return on their (sometimes massive) investment, and if it's not there, they're going to cut bait and move to new waters.
+That grace period, where you could say the magical letters "A" and "I" and immediately get funding, headcount, and at least a year's time without any accountability, is officially over. Companies are going to be looking for the return on their (sometimes massive) investment, and if it's not there, they're going to cut bait and move to new waters.
 
-And based on those reports, there's a lot of projects that are going to be cut.
+And based on those reports, there's a lot of projects that are going to be cut. That's going to translate into more layoffs in the short term, but probably more predictability in the job market in the long term. (Assuming we don't get any more "interesting" developments, of course....)
 
 #### "Tokenmaxxing" is cast aside (*p* 0.8)
 If AI-centric projects are suddenly held to ROI accountability, that means companies are going to start watching their "token spend" as carefully as they do their "budget spend" and "headcount spend", and that means the end of the era of "Use all the tokens you can" as an employee directive. Which is probably good, because most indications are that all those tokens didn't really go towards anything meaningful in the first place. (This is going to be compounded even further when the AI vendors start trying to get closer to a reasonable pricing model that generates enough income to sustain the business, which they have to start doing before too long--VC money can only stretch for so long, even when it's measured in the trillions.)
@@ -447,12 +447,6 @@ This one will be hard to measure, and probably won't kick in until the last quar
 Part of the reason the FDE term will start to slide out of fashion is because the omnipresence of LLM-powered tools is going to change some of the thought process we bring to engineering, incorporating more of a product mindset. It's inherent in some of the things I've been predicting--for example, if specification-oriented development gains traction, it will only be because the people writing the specs (that is, our current crop of engineers) have taken some basic lessons in how to think about the product ("the outcome") instead of the development. I've found this already with some of my own experiments with spec-oriented approaches, and while it's not impossible to "let go" of the implementation-driven mindset, it is a shift in thinking.
 
 (FWIW, I'm likely never going to stop thinking entirely in implementation terms, but it's probably a good thing, and an overdue thing, to take the lateral step to shift my perspective a little.)
-
-
-
-
-
-
 
 ## Wrap-up
 2027 has a lot of positive things going for it as we prepare to cross the starting line. There's a lot of ambiguity and concern, of course, but that's what happens when tech decides that in addition to all the other industries it's "disrupted", it's going to disrupt itself. The remainder of this decade will likely be the redefinition of what being in this industry looks like and what being a software developer entails and involves, and as things begin to solidify there, we'll figure out where and how everything plays out going forward. I've said it for (checks notes) at least three years running now, but the Ancient Chinese Curse said, "May you live in interesting times", and wow, were they right about it being a curse.
