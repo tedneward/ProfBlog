@@ -440,9 +440,13 @@ In this particular case, I suspect that we'll see a harness/agent/assistant come
 
 Look, in any market, when you have *hundreds* of discrete products, as we do with harnesses/agents/assistants, many of whom can't even differentiate their features against their competitors' because they all have almost exactly the same feature set, you have a market ripe for commoditization and consolidation. That scythe is coming for these companies in 2027, and there's just no amount of VC injection that can prevent it from happening.
 
+#### "Forward-Deployed Engineer" loses traction (*p* 0.6)
+This one will be hard to measure, and probably won't kick in until the last quarter of 2026, but I believe the current trendy hire title, "Forward Deployed Engineer", will begin to give way to something else. Part of it is that the role will change as engineering itself shifts (more on that in a second), but part of it will be just plain "fashion": Every company likes to think of itself as a "forward thinker" and "innovative", and if everybody else is calling their employees "FDE"s, then maybe we need a new term, just so we can seem hip and cool!
 
+#### Software engineers begin to incorporate product thinking (*p* 0.5)
+Part of the reason the FDE term will start to slide out of fashion is because the omnipresence of LLM-powered tools is going to change some of the thought process we bring to engineering, incorporating more of a product mindset. It's inherent in some of the things I've been predicting--for example, if specification-oriented development gains traction, it will only be because the people writing the specs (that is, our current crop of engineers) have taken some basic lessons in how to think about the product ("the outcome") instead of the development. I've found this already with some of my own experiments with spec-oriented approaches, and while it's not impossible to "let go" of the implementation-driven mindset, it is a shift in thinking.
 
-
+(FWIW, I'm likely never going to stop thinking entirely in implementation terms, but it's probably a good thing, and an overdue thing, to take the lateral step to shift my perspective a little.)
 
 
 
