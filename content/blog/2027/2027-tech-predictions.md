@@ -359,8 +359,10 @@ Lest you get the wrong impression about me, dear reader, let me state it plainly
 
 Oh, there's probably an analogy here with 3-D printing too, but my dad has one of those and if I go too far examining his new hobby I may lose my inheritance.
 
-#### The programming language explosion is upon us (*p* 0.6)
+#### The programming language explosion is upon us (*p* 0.7)
 One of the memes that's dropping a lot recently is that of the "proof languages" like Lean and Alloy, which offer deterministic analysis of software to predict bugs before they go live, and I think this is going to be the area of most language research in the year to come. Yes, the incorporation of natural language is also going to be floating around somewhere there, but if you're using a non-deterministic LLM coding agent, you want to know that there's some deterministic safety nets involved in there somewhere, particularly if it's being exhaustive in its analysis.
+
+Side note: in the two weeks since I started working on this post, *three* new programming languages have dropped on the ecosystem out of nowhere: [Rattle](https://rattle-lang.org/), [Blood](https://blood-lang.org/), and [Rime](https://rime-lang.dev/). (And, in accordance with either [Betteridge’s Law of Headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines) or [Amara's Law](https://deviq.com/laws/amaras-law/), we are already seeing posts proclaiming the "Death of Rust".)
 
 #### The DSL explosion is upon us (*p* 0.7)
 Even more so than general-purpose languages, though, I think we're going to see companies invest heavily into the domain-specific language space for use within their enterprise landscape. [Martin Fowler & Co commented on it](https://martinfowler.com/articles/llm-and-dsls.html). I think the corporation of the future wants to see their employees have the democratizing freedom that comes with the coding agents, but without the ability to take down production by making bad decisions. Home-grown DSLs on top of a core platform enable this "best of both worlds" scenario, particularly since core corporate decisions (such as InfoSec policies and access/non-access to certain systems) can be enforced by being buried inside the DSL's implementation, and deliberately not surfaced to the DSL programmer.
@@ -419,7 +421,7 @@ I mean, seriously, "AI security" is obviously the next big thing. It carries tha
 
 (By the way, I am really hoping I'm wrong about this one--I look forward to those ads with the about the same enthusiasm as my next root canal.)
 
-But on a related note:
+But on a related note...
 
 #### AI "sandboxes" will appear and proliferate (*p* 0.6)
 I think the attempts to guardrail the LLM itself are going to end up nowhere. It's in the nature of how they work--they simply have no notion of how which tokens coalesce into which other tokens, and trying to give them the ability to self-censor implies a degree of comprehension and rationality that they simply do not have.
